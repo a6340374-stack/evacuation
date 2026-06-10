@@ -1,4 +1,19 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://a6340374-stack.github.io/evo/sitemap.xml
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://a6340374-stack.github.io/evacuation/sitemap.xml
